@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<style>
+  /* ESTILOS GENERALES */
+  html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f9f9;
+    /* PERMITIR SCROLL SI EL CONTENIDO SUPERA EL ALTO FIJO DE H5P */
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  body {
+    padding: 20px;
+    box-sizing: border-box;
+    /* Mejora el desplazamiento en dispositivos iOS */
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .guide-container {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+    font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    box-sizing: border-box;
+  }
+
+  .guide-header {
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    text-align: center;
+  }
+
+  .guide-title { color: #2c3e50; margin: 0; font-size: 1.6rem; font-weight: 700; }
+  .guide-subtitle { color: #7f8c8d; margin-top: 10px; font-size: 1rem; }
+
+  /* BLOQUES */
+  .info-block { margin-bottom: 30px; display: flex; gap: 20px; align-items: flex-start; }
+  
+  .icon-circle {
+    background-color: #f4f6f7; color: #2980b9;
+    min-width: 50px; height: 50px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.5rem; flex-shrink: 0;
+  }
+
+  .text-area { flex-grow: 1; }
+  .text-area h4 { margin-top: 0; color: #2980b9; font-size: 1.2rem; margin-bottom: 10px; }
+  .text-area p { color: #555; line-height: 1.6; margin-bottom: 10px; font-size: 0.95rem; }
+
+  /* CAJAS TIPS */
+  .tip-box { background-color: #fff8e1; border-left: 4px solid #f1c40f; padding: 15px; border-radius: 4px; font-size: 0.9rem; color: #7f6000; margin-top: 10px; }
+  .nav-box { background-color: #e8f6f3; border-left: 4px solid #1abc9c; padding: 15px; border-radius: 4px; font-size: 0.9rem; color: #0e6251; margin-top: 10px; }
+  .btn-sim { background: #eee; padding: 2px 6px; border-radius: 4px; border: 1px solid #ccc; font-size: 0.8em; font-weight: bold; color: #333; }
+
+  /* --- NUEVO DISEÑO CONTACTO --- */
+  .contact-grid {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+  }
+
+  .contact-card {
+    flex: 1;
+    min-width: 200px;
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+  }
+  .contact-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  }
+
+  .role-title { font-weight: bold; font-size: 0.9em; text-transform: uppercase; margin-bottom: 5px; display: block; }
+  .person-name { font-size: 1.1em; font-weight: bold; color: #333; margin-bottom: 15px; display: block; }
+
+  /* Botón Andrea (Azul) */
+  .btn-andrea {
+    display: block;
+    background-color: #3498db;
+    color: white !important;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .btn-andrea:hover { background-color: #2980b9; }
+
+  /* Botón CAU (Gris Oscuro/Negro) */
+  .btn-cau {
+    display: block;
+    background-color: #34495e;
+    color: white !important;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  .btn-cau:hover { background-color: #2c3e50; }
+
+  /* --- AJUSTES RESPONSIVE PARA MÓVIL --- */
+  @media (max-width: 600px) {
+    body { padding: 10px; }
+    .guide-container { padding: 20px; }
+    .info-block { flex-direction: column; align-items: center; text-align: center; gap: 10px; }
+    .contact-card { min-width: 100%; }
+    .guide-title { font-size: 1.3rem; }
+  }
+
+</style>
+</head>
+<body>
+
+<div class="guide-container">
+
+  <div class="guide-header">
+    <h1 class="guide-title">⚙️ Antes de empezar: Guía Técnica y de Navegación</h1>
+    <p class="guide-subtitle">Sigue estos pasos para asegurar una experiencia de aprendizaje perfecta.</p>
+  </div>
+
+  <div class="info-block">
+    <div class="icon-circle">🖥️</div>
+    <div class="text-area">
+      <h4>1. Maximiza tu espacio</h4>
+      <p>Este curso utiliza Libros Interactivos anchos. Para verlo todo perfecto:</p>
+      <ul>
+        <li><strong>No ocultes el Menú Lateral del Curso:</strong> Las tablas y el diseño están adaptados para que funcionen con la barra lateral.</li>
+        <li><strong>Oculta el Índice del Libro:</strong> Dentro de los ejercicios, cierra la columna de los contenidos del propio libro interactivo.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="info-block">
+    <div class="icon-circle">🛠️</div>
+    <div class="text-area">
+      <h4>2. Herramientas externas</h4>
+      <p>✅ <strong>Recomendado:</strong> Usa <a href="https://www.wordreference.com/" target="_blank">WordReference</a> en otra pestaña.</p>
+      <p>❌ <strong>A evitar:</strong> No uses el traductor automático del navegador sobre la página del curso.</p>
+    </div>
+  </div>
+
+  <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
+
+  <div class="info-block">
+    <div class="icon-circle">🗺️</div>
+    <div class="text-area">
+      <h4>3. Ruta recomendada</h4>
+      <div class="nav-box">
+        <strong>🚀 Orden sugerido:</strong><br>
+        Aunque la navegación es libre, sigue el orden: <strong>Unidad 0 → Unidad 1 → Unidad 2...</strong> para asentar las bases.
+      </div>
+    </div>
+  </div>
+
+  <div class="info-block">
+    <div class="icon-circle">💬</div>
+    <div class="text-area">
+      <h4>4. ¿Tienes dudas? Elige a quién preguntar</h4>
+      <p>Para resolver tus problemas más rápido, contacta con la persona adecuada:</p>
+      
+      <div class="contact-grid">
+        
+        <div class="contact-card" style="border-top: 4px solid #3498db;">
+          <span class="role-title" style="color:#3498db;">🇬🇧 Dudas de Inglés / Temario</span>
+          <span class="person-name">Andrea Segura</span>
+          <a href="https://campusdtalento.es/message/index.php?id=47" target="_blank" class="btn-andrea">
+            📩 Preguntar a Andrea
+          </a>
+        </div>
+
+        <div class="contact-card" style="border-top: 4px solid #34495e;">
+          <span class="role-title" style="color:#34495e;">💻 Problemas Técnicos / CAU</span>
+          <span class="person-name">Ismael Segura</span>
+          <a href="https://campusdtalento.es/message/index.php?id=3" target="_blank" class="btn-cau">
+            🔧 Contactar Soporte
+          </a>
+        </div>
+
+      </div>
+      
+      <p style="font-size: 0.85em; color: #7f8c8d; margin-top: 15px; text-align: center;">
+        *Al hacer clic se abrirá el chat privado correspondiente en una nueva pestaña.
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  window.addEventListener('message', function(e) {
+    // Nota: El selector 'iframe' solo funcionará si este script está fuera del iframe
+    // pero lo mantenemos tal cual lo enviaste.
+    if(document.querySelector('iframe')) {
+        document.querySelector('iframe').style.height = e.data + 'px';
+    }
+  });
+</script>
+</body>
+</html>
